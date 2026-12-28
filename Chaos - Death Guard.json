@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20,
+    "revision": 21,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -4338,7 +4338,7 @@
           {"id": "5b11-6a3c-c6e2-1664", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 185},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 170},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -5025,7 +5025,7 @@
         ],
         "constraints": [{"id": "6414-ab21-60a3-1209", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 105},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -8286,7 +8286,7 @@
           {"id": "dddb-6d9e-d977-adc1", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 60},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -8430,49 +8430,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "e07c-d154-7b9d-ddfa",
-            "type": "set",
-            "value": 2,
-            "conditions": [
-              {
-                "childId": "d62d-db22-4893-4bc0",
-                "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "affects": "self.entries.4546-4a0c-b3be-e84c.profiles.Ranged Weapons",
-            "field": "a354-c1c8-a745-f9e3",
-            "type": "set",
-            "value": "D3+1",
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {"childId": "2373-df61-e37e-7376", "childName": "Poxwalkers", "field": "associations", "scope": "self", "shared": true, "type": "atLeast", "value": 1},
-                  {
-                    "childId": "3aa3-3439-ca1f-dcff",
-                    "childName": "Sorrowsyphon",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "83ad-afe0-9ee9-d7e5",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
+        "modifiers": [{"field": "e07c-d154-7b9d-ddfa", "type": "set", "value": 2, "conditions": [{"childId": "d62d-db22-4893-4bc0", "childName": "1. Incursion (1000 Point limit)", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "atLeast", "value": 1}]}, {"affects": "self.entries.4546-4a0c-b3be-e84c.profiles.Ranged Weapons", "field": "a354-c1c8-a745-f9e3", "type": "set", "value": "D3+1", "conditionGroups": [{"type": "and", "conditions": [{"childId": "2373-df61-e37e-7376", "childName": "Poxwalkers", "field": "associations", "scope": "self", "shared": true, "type": "atLeast", "value": 1}, {"childId": "3aa3-3439-ca1f-dcff", "childName": "Sorrowsyphon", "field": "selections", "includeChildSelections": true, "scope": "83ad-afe0-9ee9-d7e5", "shared": true, "type": "atLeast", "value": 1}]}]}, {"field": "51b2-306e-1021-d207", "type": "increment", "value": 10, "conditionGroups": [{"type": "and", "localConditionGroups": [{"field": "selections", "includeChildForces": true, "includeChildSelections": true, "repeats": 1, "scope": "parent", "type": "atLeast", "value": 2, "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "before", "value": 1}, {"childId": "9900-77d7-10e3-5c91", "childName": "Malignant Plaguecaster", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]}]}]}],
         "profiles": [
           {
             "name": "Gift of Contagion (Psychic)",
@@ -8788,7 +8746,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -8950,7 +8908,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -11207,7 +11165,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 140,
             "conditions": [
               {
                 "id": "f3c9-f1b2-86e0-341f",
@@ -15310,7 +15268,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 370,
+            "value": 390,
             "conditions": [
               {
                 "id": "995e-4eaa-5f0c-fe61",
@@ -16676,25 +16634,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "cd34-c1c8-b382-a8c9",
-            "type": "set",
-            "value": 2,
-            "conditions": [
-              {
-                "childId": "d62d-db22-4893-4bc0",
-                "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [{"field": "cd34-c1c8-b382-a8c9", "type": "set", "value": 2, "conditions": [{"childId": "d62d-db22-4893-4bc0", "childName": "1. Incursion (1000 Point limit)", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "atLeast", "value": 1}]}, {"field": "51b2-306e-1021-d207", "type": "set", "value": 0, "conditions": [{"childId": "model", "field": "selections", "includeChildSelections": true, "scope": "35b2-7490-1a7b-cd99", "shared": true, "type": "greaterThan", "value": 1}]}, {"field": "51b2-306e-1021-d207", "type": "increment", "value": 10, "conditionGroups": [{"type": "and", "localConditionGroups": [{"field": "selections", "includeChildForces": true, "includeChildSelections": true, "repeats": 1, "scope": "parent", "type": "atLeast", "value": 2, "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "before", "value": 1}, {"childId": "35b2-7490-1a7b-cd99", "childName": "Myphitic Blight-hauler", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]}]}]}],
         "profiles": [
           {
             "name": "Tank Hunters",
@@ -17018,7 +16958,8 @@
               }
             ]
           }
-        ]
+        ],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10}]
       },
       {
         "name": "Foetid Bloat-drone",
@@ -20051,7 +19992,7 @@
           {"id": "e858-032d-6580-49ef", "field": "716d-91b7-d55a-1022", "includeChildSelections": true, "scope": "self", "shared": true, "type": "min", "value": 0}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -20472,7 +20413,7 @@
         ],
         "constraints": [{"id": "c78f-ad97-6d23-f857", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 375},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 390},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -25474,7 +25415,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 265},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 255},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -25935,7 +25876,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 280},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 270},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -26210,7 +26151,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 115},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 105},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -26561,7 +26502,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -26619,7 +26560,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -27324,7 +27265,7 @@
           }
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 45},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 40},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -30009,7 +29950,7 @@
         "type": "upgrade",
         "categoryLinks": [{"name": "Damage Dx+0 Modifier", "id": "9bff-8f46-a31a-cdba", "hidden": false, "primary": false, "targetId": "982b-de77-dd2d-d9bd"}],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 15},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 10},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -30171,7 +30112,7 @@
               {"id": "abc9-bdfd-f455-c350", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
             ],
             "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 40},
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 25},
               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
               {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
               {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -30261,7 +30202,7 @@
               {"id": "af70-1bba-6d57-6504", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
             ],
             "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 20},
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 30},
               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
               {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
               {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -31975,7 +31916,7 @@
             "type": "upgrade",
             "constraints": [{"id": "440b-7411-cf78-1450", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
             "costs": [
-              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 35},
+              {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 20},
               {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
               {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
               {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},

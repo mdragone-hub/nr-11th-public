@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 26,
+    "revision": 27,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2035,7 +2035,7 @@
           {"name": "Vindicare Assassin", "id": "1a2b-c659-2355-cec8", "primary": false, "targetId": "bbce-4a66-765f-6f5f"},
           {"name": "Officio Assassinorum", "id": "1118-2860-eef5-aa28", "hidden": false, "primary": false, "targetId": "a4ee-37ff-8c62-fd6b"}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 110}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}],
         "infoLinks": [
           {"name": "Assigned Agents", "id": "41c9-9539-975a-4b1e", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Lone Operative", "id": "ebd6-94c9-1462-91fe", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
@@ -2070,7 +2070,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 15,
+            "value": 25,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -2367,7 +2367,7 @@
           {"name": "Officio Assassinorum", "id": "e83c-6a76-2c20-0dfb", "hidden": false, "primary": false, "targetId": "a4ee-37ff-8c62-fd6b"}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -2380,32 +2380,7 @@
           {"name": "Deep Strike", "id": "8251-6cc0-fd79-a9bf", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Shadow Assignment", "id": "ee1f-d532-8cf9-511d", "hidden": false, "targetId": "3882-3521-d644-a482", "type": "profile"}
         ],
-        "modifiers": [
-          {
-            "comment": "Agents visibility",
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
-                  {
-                    "childId": "e08b-2448-5606-fefb",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
+        "modifiers": [{"comment": "Agents visibility", "field": "hidden", "type": "set", "value": true, "conditionGroups": [{"type": "and", "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}, {"childId": "e08b-2448-5606-fefb", "field": "selections", "includeChildForces": true, "includeChildSelections": true, "scope": "roster", "shared": true, "type": "lessThan", "value": 1}]}]}, {"field": "51b2-306e-1021-d207", "type": "increment", "value": 10, "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "includeChildSelections": false, "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]}],
         "profiles": [
           {
             "name": "Culexus Assassin",
@@ -2610,7 +2585,7 @@
           {"name": "Officio Assassinorum", "id": "0029-cbc7-e205-8c11", "hidden": false, "primary": false, "targetId": "a4ee-37ff-8c62-fd6b"}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
@@ -2668,7 +2643,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -2863,7 +2838,7 @@
           {"name": "Callidus Assassin", "id": "5642-2f63-e61d-fce2", "primary": false, "targetId": "9063-fa49-9ba2-9350"},
           {"name": "Officio Assassinorum", "id": "4609-e99b-cb43-36fd", "hidden": false, "primary": false, "targetId": "a4ee-37ff-8c62-fd6b"}
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}],
         "infoLinks": [
           {"name": "Assigned Agents", "id": "b6f5-167-9b7a-40f0", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Deep Strike", "id": "c7b6-1da2-946c-cf66", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
@@ -2872,32 +2847,7 @@
           {"name": "Infiltrators", "id": "d768-f450-fbd1-5297", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
           {"name": "Shadow Assignment", "id": "4473-0126-204b-4a6a", "hidden": false, "targetId": "3882-3521-d644-a482", "type": "profile"}
         ],
-        "modifiers": [
-          {
-            "comment": "Agents visibility",
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
-                  {
-                    "childId": "e08b-2448-5606-fefb",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
+        "modifiers": [{"comment": "Agents visibility", "field": "hidden", "type": "set", "value": true, "conditionGroups": [{"type": "and", "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}, {"childId": "e08b-2448-5606-fefb", "field": "selections", "includeChildForces": true, "includeChildSelections": true, "scope": "roster", "shared": true, "type": "lessThan", "value": 1}]}]}, {"field": "51b2-306e-1021-d207", "type": "increment", "value": 10, "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "includeChildSelections": false, "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]}],
         "profiles": [
           {
             "name": "Callidus Assassin",
@@ -4481,7 +4431,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}],
         "entryLinks": [
           {
             "name": "Crusade",
@@ -4612,48 +4562,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
-                  {
-                    "childId": "e08b-2448-5606-fefb",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "bf5a-a52e-08a1-4130",
-            "type": "set",
-            "value": 4,
-            "conditions": [
-              {
-                "childId": "d62d-db22-4893-4bc0",
-                "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [{"field": "hidden", "type": "set", "value": true, "conditionGroups": [{"type": "and", "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}, {"childId": "e08b-2448-5606-fefb", "field": "selections", "includeChildForces": true, "includeChildSelections": true, "scope": "roster", "shared": true, "type": "lessThan", "value": 1}]}]}, {"field": "bf5a-a52e-08a1-4130", "type": "set", "value": 4, "conditions": [{"childId": "d62d-db22-4893-4bc0", "childName": "1. Incursion (1000 Point limit)", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]}, {"field": "51b2-306e-1021-d207", "type": "increment", "value": 10, "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "includeChildSelections": false, "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]}],
         "profiles": [
           {
             "name": "Breaching Team",
@@ -5885,7 +5794,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 80}],
         "entryLinks": [
           {
             "name": "Cyber-mastiff",
@@ -6070,7 +5979,7 @@
           },
           {
             "field": "51b2-306e-1021-d207",
-            "type": "decrement",
+            "type": "increment",
             "value": 5,
             "conditions": [
               {
@@ -6744,7 +6653,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 85}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 75}],
         "entryLinks": [
           {
             "name": "Cyber-mastiff",
@@ -6885,68 +6794,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1},
-                  {
-                    "childId": "e08b-2448-5606-fefb",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "6f62-1f1a-6e4b-59db",
-            "type": "set",
-            "value": 4,
-            "conditions": [
-              {
-                "childId": "d62d-db22-4893-4bc0",
-                "childName": "1. Incursion (1000 Point limit)",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "affects": "self.entries.recursive.profiles.Ranged Weapons",
-            "field": "7f1b-8591-2fcf-d01c",
-            "join": ", ",
-            "skipIfPresent": "Ignores Cover",
-            "type": "append",
-            "value": "Ignores Cover",
-            "conditions": [
-              {
-                "childId": "cfc6-5531-53cb-1964",
-                "childName": "Ordo Hereticus, Purgation Force",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [{"field": "hidden", "type": "set", "value": true, "conditionGroups": [{"type": "and", "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}, {"childId": "e08b-2448-5606-fefb", "field": "selections", "includeChildForces": true, "includeChildSelections": true, "scope": "roster", "shared": true, "type": "lessThan", "value": 1}]}]}, {"field": "6f62-1f1a-6e4b-59db", "type": "set", "value": 4, "conditions": [{"childId": "d62d-db22-4893-4bc0", "childName": "1. Incursion (1000 Point limit)", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]}, {"affects": "self.entries.recursive.profiles.Ranged Weapons", "field": "7f1b-8591-2fcf-d01c", "join": ", ", "skipIfPresent": "Ignores Cover", "type": "append", "value": "Ignores Cover", "conditions": [{"childId": "cfc6-5531-53cb-1964", "childName": "Ordo Hereticus, Purgation Force", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "atLeast", "value": 1}]}, {"field": "51b2-306e-1021-d207", "type": "increment", "value": 10, "conditions": [{"childId": "b00-cd86-4b4c-97ba", "field": "selections", "includeChildSelections": false, "scope": "primary-catalogue", "shared": true, "type": "notInstanceOf", "value": 1}]}],
         "profiles": [
           {
             "name": "Vigilant Squad",
@@ -15719,7 +15567,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90}],
         "entryLinks": [
           {
             "name": "Crusade",
@@ -15854,7 +15702,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -16800,7 +16648,7 @@
           {"id": "de06-3afe-b941-6d46", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 6}
         ],
         "costs": [
-          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 90},
+          {"name": "pts", "typeId": "51b2-306e-1021-d207", "value": 100},
           {"name": "Crusade Points", "typeId": "b03b-c239-15a5-da55", "value": 0},
           {"name": "Crusade: Battle Honours", "typeId": "75bb-ded1-c86d-bdf0", "value": 0},
           {"name": "Crusade: Experience", "typeId": "a623-fe74-1d33-cddf", "value": 0},
